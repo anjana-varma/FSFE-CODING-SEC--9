@@ -1,0 +1,55 @@
+
+/* Universal Selector */
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+    background-color: lightgray;
+    margin: 20px;
+}
+
+/* ID Selector */
+#header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Group Selector */
+h1, h2 {
+    text-align: center;
+}
+
+/* Class Selector */
+.employee-card {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Element Selector */
+h3 {
+    color: brown;
+    border-bottom: 1px solid gray;
+    padding-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+}
+
+/* ID Selector */
+#footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+}
